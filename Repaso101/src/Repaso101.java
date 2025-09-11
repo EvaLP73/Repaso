@@ -7,8 +7,8 @@ public class Repaso101 {
         String[] separados = texto.split(";");
 
         for (String separado : separados) {
-            suma += Integer.parseInt(separado);
-            System.out.println("El total es: " + suma);
+            suma += Integer.parseInt(separado);           
         }
+        System.out.println("El total es: " + suma);
     }
 }
